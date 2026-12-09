@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.14), transparent 34rem),
+    linear-gradient(135deg, #eef4ff 0%, #f8fafc 45%, #fff7ed 100%);
+  color: #111827;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.race-banner {
+  background: linear-gradient(105deg, #0f172a 15%, #172554 60%, #9a3412);
+}
+
+.race-banner-track {
+  position: absolute;
+  z-index: -1;
+  inset: -42% -14% -98% 34%;
+  transform: rotate(-16deg);
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    ellipse at center,
+    transparent 0 17px,
+    rgb(255 237 213 / 35%) 18px 19px,
+    transparent 20px 24px
+  );
+  mask-image: linear-gradient(90deg, transparent, black 45%);
+}
